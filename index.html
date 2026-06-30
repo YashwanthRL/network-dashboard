@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚀 Network Monitor Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h1>📡 Net<span>Monitor</span></h1>
+            </div>
+            
+            <div class="status-summary">
+                <div class="summary-item">
+                    <span class="label">Services</span>
+                    <span class="value" id="totalServices">0</span>
+                </div>
+                <div class="summary-item">
+                    <span class="label">Online</span>
+                    <span class="value" id="onlineServices">0</span>
+                </div>
+                <div class="summary-item">
+                    <span class="label">Avg Response</span>
+                    <span class="value" id="avgResponse">0ms</span>
+                </div>
+            </div>
+
+            <div class="service-list" id="serviceList">
+                <!-- Services will be rendered here by JavaScript -->
+            </div>
+
+            <div class="sidebar-footer">
+                <button id="themeToggle" class="theme-btn">🌙 Dark</button>
+                <button id="refreshBtn" class="refresh-btn">🔄 Refresh</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="main-header">
+                <div class="header-info">
+                    <h2>📊 Response Time History</h2>
+                    <span id="lastUpdated">Last checked: Never</span>
+                </div>
+                <div class="header-controls">
+                    <span class="live-indicator" id="liveIndicator">● Live</span>
+                </div>
+            </header>
+
+            <div class="chart-container">
+                <canvas id="responseChart"></canvas>
+            </div>
+
+            <div class="logs-container">
+                <div class="logs-header">
+                    <h3>📋 Activity Log</h3>
+                    <button id="clearLogs" class="clear-btn">Clear</button>
+                </div>
+                <div class="logs-list" id="logsList">
+                    <div class="log-entry">System initialized...</div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

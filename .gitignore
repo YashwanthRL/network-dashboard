@@ -1,0 +1,10 @@
+# VS Code
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node (if you ever add it)
+node_modules/
